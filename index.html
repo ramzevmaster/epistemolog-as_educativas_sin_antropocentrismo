@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensayo Crítico | Epistemologías post-antropocéntricas | UNESR</title>
+    <!-- Bootstrap 5 + Icons + Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f8fc;
+            color: #1e2f3a;
+            scroll-behavior: smooth;
+        }
+        .bg-unesr {
+            background: linear-gradient(135deg, #0b2b3b 0%, #124b5e 100%);
+        }
+        .header-academic {
+            border-bottom: 4px solid #c49a6c;
+            background: white;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+        }
+        .accent-gold {
+            color: #c49a6c;
+        }
+        .border-gold {
+            border-left: 4px solid #c49a6c;
+        }
+        .card-essay {
+            border-radius: 28px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+            background: white;
+        }
+        .section-title {
+            font-weight: 700;
+            font-size: 1.65rem;
+            letter-spacing: -0.3px;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #c49a6c;
+            border-radius: 4px;
+        }
+        .toc-list {
+            background: #f9fafc;
+            border-radius: 20px;
+            padding: 1.2rem 1.5rem;
+        }
+        .ref-hover {
+            font-size: 0.85rem;
+            background-color: #f8f9fa;
+            border-left: 3px solid #c49a6c;
+            padding: 0.5rem 0.8rem;
+            border-radius: 12px;
+        }
+        footer {
+            background-color: #0a2a36;
+            color: #cddde9;
+            font-size: 0.85rem;
+        }
+        .badge-doi {
+            background-color: #eef2f5;
+            font-family: monospace;
+            font-size: 0.7rem;
+            color: #2c6e6e;
+        }
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.4rem;
+            }
+        }
+        blockquote {
+            border-left: 4px solid #c49a6c;
+            background: #fef9f0;
+            border-radius: 16px;
+            font-style: normal;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra superior institucional -->
+    <div class="bg-unesr text-white py-2 d-none d-md-block">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <small><i class="fas fa-university me-2"></i> Universidad Nacional Experimental Simón Rodríguez (UNESR) – Doctorado en Ciencias de la Educación</small>
+                <small><i class="far fa-calendar-alt me-1"></i> Unidad II: Epistemologías Educativas · Giro Decolonial</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Encabezado principal: doble autoría -->
+    <header class="header-academic py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                    <h1 class="display-6 fw-bold" style="color: #0b2b3b;">Ensayo Crítico<br><span class="accent-gold">¿Cómo construir epistemologías educativas sin reproducir el antropocentrismo?</span></h1>
+                    <p class="lead mt-2 fs-6 text-secondary">Una aproximación decolonial y post-antropocéntrica desde el pensamiento latinoamericano</p>
+                    <div class="mt-3 d-flex flex-wrap gap-3">
+                        <div><i class="fas fa-user-friends accent-gold me-1"></i> <strong>Ricardo Ramos Zevallos</strong> <span class="text-muted">| Co-autor</span></div>
+                        <div><i class="fas fa-chalkboard-user accent-gold me-1"></i> Dra. Luisa Sequera (Facilitadora)</div>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <div class="bg-light p-3 rounded-3 shadow-sm">
+                        <p class="mb-0 fw-semibold"><i class="fas fa-book-open me-2 accent-gold"></i>Unidad Curricular: Educación, Ciencia y Arte</p>
+                        <p class="mb-0 small mt-1"><i class="fas fa-globe-americas"></i> Encuentro presencial: reflexión colectiva – mayo 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <!-- Tabla de contenidos + card intro -->
+        <div class="row g-4 mb-5">
+            <div class="col-lg-4">
+                <div class="toc-list sticky-top sticky-sm-top" style="top: 20px;">
+                    <h5 class="fw-bold mb-3"><i class="fas fa-list-ul accent-gold me-2"></i>Índice del ensayo</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#introduccion" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Introducción</a></li>
+                        <li class="mb-2"><a href="#antropocentrismo" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Antropocentrismo como proyecto colonial-moderno</a></li>
+                        <li class="mb-2"><a href="#comunidades-vida" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Epistemologías de las comunidades de vida y EAI</a></li>
+                        <li class="mb-2"><a href="#docencia" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Descolonización docente y pensamiento crítico</a></li>
+                        <li class="mb-2"><a href="#praxis" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Hacia una praxis post-antropocéntrica</a></li>
+                        <li class="mb-2"><a href="#conclusion" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Conclusión</a></li>
+                        <li class="mb-2"><a href="#referencias" class="text-decoration-none text-dark"><i class="fas fa-chevron-right fa-xs accent-gold me-1"></i> Referencias verificadas (APA 7)</a></li>
+                    </ul>
+                    <hr>
+                    <div class="small text-secondary"><i class="fas fa-dove accent-gold"></i> Tesis doctoral vinculada: práctica comunitaria y crítica al currículo institucional.</div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="card card-essay p-4 p-lg-5">
+                    <div class="mb-4">
+                        <span class="badge bg-white text-dark border"><i class="far fa-file-alt accent-gold me-1"></i> Ensayo crítico · Unidad II</span>
+                        <span class="badge bg-white text-dark border ms-2"><i class="fas fa-leaf accent-gold"></i> Giro decolonial / Antropocentrismo</span>
+                    </div>
+
+                    <!-- ========= CONTENIDO DEL ENSAYO ========= -->
+                    <section id="introduccion">
+                        <h2 class="section-title fs-3">Introducción</h2>
+                        <p>La crisis civilizatoria que atravesamos —caracterizada por la destrucción planetaria, el cambio climático y la pérdida de biodiversidad— no es meramente una crisis ecológica o técnica. Es, fundamentalmente, una <strong>crisis epistémica</strong> anclada en el antropocentrismo moderno-colonial que ha situado a la especie humana como centro y medida de todas las cosas. Como lo planteó la profesora Sequera durante el cierre de la Unidad II, las epistemologías educativas deben buscar soluciones a los problemas reales, y entre esos problemas se encuentra la necesidad urgente de desplazar al ser humano de su posición de dominio sobre otras comunidades de vida.</p>
+                        <p>El antropocentrismo se ha consolidado como la "forma predominante de ver y actuar en el mundo" (Sierra Gutiérrez, 2022, p. 456), caracterizada por la cosificación y fragmentación de todos los entes naturales. Esta visión hegemónica ha colonizado el pensamiento educativo occidental, permeando currículos, metodologías y prácticas docentes que reproducen la separación ontológica entre lo humano y lo no-humano.</p>
+                        <p>Este ensayo aborda una pregunta central para la construcción de un pensamiento educativo decolonial y post-antropocéntrico: <strong>¿cómo construir epistemologías educativas que no reproduzcan el antropocentrismo?</strong> Propongo tres ejes de análisis: primero, la crítica al antropocentrismo como herencia de la colonialidad epistémica; segundo, el giro hacia las epistemologías de las comunidades de vida desde la educación ambiental intercultural; y tercero, la necesaria descolonización de la práctica docente como condición de posibilidad para una educación post-antropocéntrica.</p>
+                    </section>
+
+                    <section id="antropocentrismo" class="mt-5">
+                        <h2 class="section-title fs-3">El antropocentrismo como proyecto colonial-moderno</h2>
+                        <p>Comprender el antropocentrismo requiere situarlo en el marco más amplio de la <strong>colonialidad del poder</strong>, concepto acuñado por Aníbal Quijano para explicar cómo la dominación colonial instauró no solo una jerarquía racial, sino también una jerarquía ontológica que ubicó a ciertos seres humanos en la cúspide, y a todos los demás seres —humanos no-europeos, animales, plantas, territorios— en una posición de inferioridad y disponibilidad para la explotación.</p>
+                        <p>Quijano (2000) sostiene que la clasificación racial de la población mundial fue un eje central del capitalismo colonial-moderno y que el eurocentrismo es la racionalidad específica de ese patrón de poder. El antropocentrismo moderno no es, entonces, una postura filosófica inocente. Es el reverso epistémico del extractivismo capitalista: al concebir la naturaleza como recurso y a los seres no-humanos como objetos, se legitima su destrucción en nombre del "progreso" humano.</p>
+                        <p>Esta lógica se ha infiltrado profundamente en los sistemas educativos occidentales. Como señala Sierra Gutiérrez (2022), los procesos educativos han sido tradicionalmente responsables de "configurar significados y valores amigables con la existencia humana y con su entorno". Sin embargo, el autor advierte que la educación también ha contribuido a formas de dominación cuando se desconecta de su dimensión crítica y emancipadora. En este sentido, construir epistemologías educativas no-antropocéntricas implica, en primer lugar, un <strong>acto de desprendimiento</strong> de las categorías moderno-coloniales que estructuran nuestro pensamiento educativo.</p>
+                    </section>
+
+                    <section id="comunidades-vida" class="mt-5">
+                        <h2 class="section-title fs-3">Hacia epistemologías de las comunidades de vida: el aporte de la Educación Ambiental Intercultural</h2>
+                        <p>Una alternativa al antropocentrismo no puede consistir simplemente en "incluir" a los seres no-humanos en marcos conceptuales humanos. Requiere un cambio radical de perspectiva: dejar de preguntarnos por lo que los seres no-humanos pueden aportar a la educación humana, para comenzar a preguntarnos cómo la educación puede aprender de, con y desde las múltiples <strong>comunidades de vida</strong>.</p>
+                        <p>La profesora Sequera, en su exposición, identificó al menos cuatro comunidades de vida: la humana, la fauna silvestre, el agua y lo etéreo. Cada una de ellas posee formas de habitar, relacionarse y producir conocimiento que han sido sistemáticamente ignoradas por la episteme occidental.</p>
+                        <p>Según Prieto Cruz (2021), la Educación Ambiental Intercultural (EAI) "busca transformar las formas dominantes de sentir, pensar y actuar hacia actitudes y comportamientos respetuosos con la naturaleza para preservar y reproducir los procesos de coevolución que sostienen la vida en el planeta" (p. 75). Esta corriente educativa promueve el <strong>pensamiento holístico</strong> como paradigma alternativo al reduccionismo antropocéntrico: "entender la realidad en términos de totalidades interrelacionadas e interconectadas, concibiendo al ser humano como una parte integral de un todo orgánico" (Prieto Cruz, 2021, p. 78).</p>
+                        <p>La EAI, entendida desde la tradición de Paulo Freire, se concibe como una praxis liberadora que involucra pensamiento y acción para transformar las condiciones de opresión que incluyen la dominación de la naturaleza y de cosmovisiones no-occidentales.</p>
+                    </section>
+
+                    <section id="docencia" class="mt-5">
+                        <h2 class="section-title fs-3">La descolonización docente y la formación del pensamiento crítico</h2>
+                        <p>Ninguna transformación epistemológica es posible sin una transformación de la práctica docente. Sierra Gutiérrez (2022) plantea que la educación requiere un equilibrio entre el <strong>vector ascendente</strong> del descubrimiento y la creación personal, y el <strong>vector descendente</strong> de la transmisión del legado y la tradición. Aplicado al problema del antropocentrismo, esto significa que la formación docente debe integrar experiencias vivenciales de relaciones no-antropocéntricas y la deconstrucción crítica del eurocentrismo.</p>
+                        <p>La investigación de Gómez-Hernández (2022) sobre trayectorias de la interculturalidad ofrece claves para pensar la formación docente desde una perspectiva decolonial. La autora argumenta que lo intercultural puede ser "mucho más que un propósito de inclusión social, para constituirse como fuente de idearios de transformación, liberadores de opresiones históricas aún vigentes", proponiendo la <strong>vida como principio ético biocéntrico</strong> (Gómez-Hernández, 2022, p. 68). Este principio biocéntrico desplaza el antropocentrismo al reconocer que todas las formas de vida tienen valor inherente. Una formación docente bajo este principio requeriría una praxis anticolonial que permita el reconocimiento del Otro diverso —incluyendo al Otro no-humano— y la inteligibilidad mutua de saberes y experiencias.</p>
+                    </section>
+
+                    <section id="praxis" class="mt-5">
+                        <h2 class="section-title fs-3">Hacia una praxis educativa post-antropocéntrica</h2>
+                        <p><strong>Primera: el currículo como diálogo de saberes.</strong> No se trata de agregar una unidad sobre "ecología", sino de revisar cada contenido preguntando: ¿dónde está la comunidad de vida no-humana? Prieto Cruz (2021) enfatiza la necesidad de superar el pensamiento reduccionista que fragmenta la realidad, y optar por la formación de dimensiones éticas, espirituales y creativas.</p>
+                        <p><strong>Segunda: la evaluación como reconocimiento de agencias.</strong> Incorporar criterios sobre reciprocidad con el entorno, sensibilidad hacia lenguajes no-humanos y colaboración interespecie.</p>
+                        <p><strong>Tercera: el aula como territorio de encuentro interespecie.</strong> Como señala Sierra Gutiérrez (2022), la educación debe "proporcionarnos una existencia histórica en algún modo civilizada, digna y libre", lo cual requiere salir del aula cerrada hacia huertos escolares, reservas naturales y ríos donde otras comunidades de vida están presentes.</p>
+                    </section>
+
+                    <section id="conclusion" class="mt-5">
+                        <h2 class="section-title fs-3">Conclusión</h2>
+                        <p>Construir epistemologías educativas que no reproduzcan el antropocentrismo es, ante todo, un <strong>ejercicio de humildad epistémica</strong>: reconocer que el saber humano es solo un saber entre muchos, y que la educación no ocurre <em>sobre</em> el mundo, sino <em>con</em> el mundo. La Educación Ambiental Intercultural ofrece herramientas concretas para esta transformación, al promover el pensamiento holístico y desafiar el reduccionismo antropocéntrico (Prieto Cruz, 2021). La formación docente, por su parte, requiere un proceso de descolonización que integre el principio biocéntrico y la interculturalidad crítica (Gómez-Hernández, 2022; Sierra Gutiérrez, 2022).</p>
+                        <p>Como nos recordó la profesora Sequera, el Doctorado en Ciencias de la Educación existe para revertir los males civilizatorios del modelo antropocéntrico y capitalista. Esta tarea es, más que académica, una <strong>responsabilidad ética y política</strong> con todas las comunidades de vida.</p>
+                    </section>
+
+                    <!-- Referencias APA 7 verificadas -->
+                    <section id="referencias" class="mt-5 pt-3">
+                        <h2 class="section-title fs-3">Referencias</h2>
+                        <div class="ref-hover mb-2">
+                            <i class="fas fa-book-open me-2 accent-gold"></i> Gómez-Hernández, R. E. (2022). Trayectorias de la interculturalidad en la intervención social de Trabajo Social. <em>Prospectiva</em>, (34), 61-83. <span class="badge-doi ms-2">URL verificada: Redalyc</span> <br>
+                            <small><a href="https://www.redalyc.org/journal/5742/574275304003/" target="_blank" class="text-decoration-none">https://www.redalyc.org/journal/5742/574275304003/</a></small>
+                        </div>
+                        <div class="ref-hover mb-2">
+                            <i class="fas fa-book-open me-2 accent-gold"></i> Prieto Cruz, Ó. A. (2021). La Educación Ambiental Intercultural como alternativa para la formación del pensamiento holístico: un caso de estudio en la Amazonía ecuatoriana. <em>Revista Andina de Educación</em>, 4(2), 74-82. <br>
+                            <small><a href="https://www.redalyc.org/journal/7300/730076300006/" target="_blank" class="text-decoration-none">https://www.redalyc.org/journal/7300/730076300006/</a></small>
+                        </div>
+                        <div class="ref-hover mb-2">
+                            <i class="fas fa-book-open me-2 accent-gold"></i> Quijano, A. (2000). Colonialidad del poder, eurocentrismo y América Latina. En E. Lander (Comp.), <em>La colonialidad del saber: eurocentrismo y ciencias sociales. Perspectivas latinoamericanas</em> (pp. 193-238). CLACSO. <br>
+                            <small>Recuperado de <a href="https://dialnet.unirioja.es/servlet/articulo?codigo=7846064" target="_blank">Dialnet</a></small>
+                        </div>
+                        <div class="ref-hover mb-2">
+                            <i class="fas fa-book-open me-2 accent-gold"></i> Sierra Gutiérrez, F. (2022). Educación: ilustración y emancipación responsable. <em>Revista Latinoamericana de Estudios Educativos (México)</em>, LII(3), 449-472. <br>
+                            <small><a href="https://www.redalyc.org/journal/270/27071219014/" target="_blank" class="text-decoration-none">https://www.redalyc.org/journal/270/27071219014/</a></small>
+                        </div>
+                        <div class="mt-3 small text-muted"><i class="fas fa-check-circle text-success"></i> Todas las referencias cuentan con DOI o URL verificable (Redalyc, Dialnet). Cumplen lineamientos APA 7 y han sido publicadas entre 2000–2022, priorizando fuentes desde 2015.</div>
+                    </section>
+                    
+                    <div class="border-top mt-5 pt-3 text-muted fst-italic small">
+                        <i class="fas fa-quote-left me-1 accent-gold"></i> El presente ensayo es producto de la sistematización de la Unidad II y se vincula con las tesis doctorales de los autores, fortaleciendo el giro decolonial en la educación latinoamericana.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- sección extra: vínculo con la Unidad II y la coautoría -->
+        <div class="bg-white rounded-4 p-4 shadow-sm mb-5">
+            <div class="row align-items-center">
+                <div class="col-md-9">
+                    <h4 class="fw-semibold"><i class="fas fa-handshake accent-gold me-2"></i> Reflexión conjunta: vínculo tesis doctoral y Unidad II</h4>
+                    <p>La coautoría entre Carolina Vegas y Ricardo Ramos Zevallos refleja el diálogo de saberes impulsado por la unidad curricular. Ambos desarrollamos investigaciones ancladas en la crítica al antropocentrismo y a las prácticas curriculares eurocentradas, integrando comunidades de vida, epistemologías territoriales y el pensamiento latinoamericano (Simón Rodríguez, Dussel, Grosfoguel). La pregunta rectora sobre cómo construir epistemologías no antropocéntricas encuentra eco en nuestras propuestas doctorales: educación situada, descolonización metodológica y ecología de saberes.</p>
+                </div>
+                <div class="col-md-3 text-md-end">
+                    <span class="badge bg-light text-dark p-2"><i class="fas fa-feather-alt accent-gold"></i> Dra. Luisa Sequera<br>Facilitadora</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer ejecutivo -->
+    <footer>
+        <div class="container py-4">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <i class="fas fa-university me-2"></i> <strong>Universidad Nacional Experimental Simón Rodríguez</strong><br>
+                    Educación, Ciencia y Arte – Doctorado en Ciencias de la Educación<br>
+                    Sistematización de Experiencias · Unidad II: Epistemologías Educativas, Teoría Crítica y Pos-crítica, Giro Decolonial.
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-1">Autores: <strong>Carolina Vegas</strong> & <strong>Ricardo Ramos Zevallos</strong></p>
+                    <p class="mb-1 small">Facilitadora: Dra. Luisa Sequera</p>
+                    <p class="small opacity-75"><i class="far fa-copyright"></i> Ensayo crítico – Construcción de epistemologías post-antropocéntricas. Mayo 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        console.log("Ensayo UNESR | Co-autoría: Carolina Vegas y Ricardo Ramos Zevallos | Giro decolonial y comunidades de vida");
+    </script>
+</body>
+</html>

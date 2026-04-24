@@ -1,0 +1,1 @@
+# epistemolog-as_educativas_sin_antropocentrismo
